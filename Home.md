@@ -52,6 +52,7 @@ start.bat
 cd backend
 chmod +x start.sh
 ./start.sh
+</code></pre>
 
 # Start frontend (in a new terminal)
 cd frontend

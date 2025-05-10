@@ -4,14 +4,14 @@
 <p>Welcome to the official wiki for SmartRecommender, a comprehensive full-stack product recommendation platform. This wiki provides documentation on how to use, configure, and extend the system.</p>
 <h2>Table of Contents</h2>
 <ol>
-<li><a href="https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#overview">Overview</a></li>
-<li><a href="https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#getting-started">Getting Started</a></li>
-<li><a href="https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#architecture">Architecture</a></li>
-<li><a href="https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#recommendation-algorithms">Recommendation Algorithms</a></li>
-<li><a href="https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#database-structure">Database Structure</a></li>
-<li><a href="https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#api-documentation">API Documentation</a></li>
-<li><a href="https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#contribution-guidelines">Contribution Guidelines</a></li>
-<li><a href="https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#troubleshooting">Troubleshooting</a></li>
+<li><a href="#overview">Overview</a></li>
+<li><a href="#getting-started">Getting Started</a></li>
+<li><a href="#architecture">Architecture</a></li>
+<li><a href="#recommendation-algorithms">Recommendation Algorithms</a></li>
+<li><a href="#database-structure">Database Structure</a></li>
+<li><a href="#api-documentation">API Documentation</a></li>
+<li><a href="#contribution-guidelines">Contribution Guidelines</a></li>
+<li><a href="#troubleshooting">Troubleshooting</a></li>
 </ol>
 <h2>Overview</h2>
 <p>SmartRecommender is a full-stack platform that delivers personalized product recommendations by combining machine learning, uncertainty modeling, and user behavior analysis. The system enhances user experience through dynamic, intelligent suggestions based on real-world data.</p>
@@ -219,14 +219,14 @@ Welcome to the official wiki for SmartRecommender, a comprehensive full-stack pr
 
 ## Table of Contents
 
-1. [[Overview](https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#overview)](#overview)
-2. [[Getting Started](https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#getting-started)](#getting-started)
-3. [[Architecture](https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#architecture)](#architecture)
-4. [[Recommendation Algorithms](https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#recommendation-algorithms)](#recommendation-algorithms)
-5. [[Database Structure](https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#database-structure)](#database-structure)
-6. [[API Documentation](https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#api-documentation)](#api-documentation)
-7. [[Contribution Guidelines](https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#contribution-guidelines)](#contribution-guidelines)
-8. [[Troubleshooting](https://claude.ai/chat/0164638c-a950-49e1-8bfb-27f614ae9479#troubleshooting)](#troubleshooting)
+1. [[Overview](#overview)](#overview)
+2. [[Getting Started](#getting-started)](#getting-started)
+3. [[Architecture](#architecture)](#architecture)
+4. [[Recommendation Algorithms](#recommendation-algorithms)](#recommendation-algorithms)
+5. [[Database Structure](#database-structure)](#database-structure)
+6. [[API Documentation](#api-documentation)](#api-documentation)
+7. [[Contribution Guidelines](#contribution-guidelines)](#contribution-guidelines)
+8. [[Troubleshooting](#troubleshooting)](#troubleshooting)
 
 ## Overview
 
@@ -367,7 +367,7 @@ Recommends products with similar attributes to those a user has previously shown
 
 Identifies products frequently bought together using the Apriori algorithm.
 
-[[Detailed documentation](https://claude.ai/.methods/association_rules.md)](/.methods/association_rules.md)
+[[Detailed documentation](.methods/association_rules.md)](/.methods/association_rules.md)
 
 ### 4. Fuzzy Search
 
@@ -379,13 +379,13 @@ Provides intelligent search with typo tolerance and partial matching capabilitie
 
 Analyzes customer reviews to recommend positively reviewed products.
 
-[[Detailed documentation](https://claude.ai/.methods/sentiment_analysis.md)](/.methods/sentiment_analysis.md)
+[[Detailed documentation](/.methods/sentiment_analysis.md)](/.methods/sentiment_analysis.md)
 
 ### 6. Probabilistic Methods
 
 Predicts user purchase probabilities and product demand using statistical methods.
 
-[[Detailed documentation](https://claude.ai/.methods/probabilistic_methods.md)](/.methods/probabilistic_methods.md)
+[[Detailed documentation](/.methods/probabilistic_methods.md)](/.methods/probabilistic_methods.md)
 
 ## Database Structure
 
@@ -412,7 +412,7 @@ The system uses PostgreSQL with a comprehensive schema of 24 interconnected tabl
 - Purchase Patterns
 - Risk Assessment
 
-See the [[database documentation](https://claude.ai/.database/)](/.database/) directory for complete database documentation and entity relationship diagrams.
+See the [[database documentation](/.database/)](/.database/) directory for complete database documentation and entity relationship diagrams.
 
 ## API Documentation
 
@@ -492,6 +492,6 @@ We welcome contributions to the SmartRecommender project! Please see [[CONTRIBUT
 
 If you encounter issues not covered here:
 
-1. Check the existing [[GitHub Issues](https://github.com/yourusername/SmartRecommender/issues)](https://github.com/yourusername/SmartRecommender/issues)
+1. Check the existing [[GitHub Issues](https://github.com/dawidolko/SmartRecommender/issues)](https://github.com/dawidolko/SmartRecommender/issues)
 2. Open a new issue with detailed information about your problem
 3. Contact the development team via GitHub

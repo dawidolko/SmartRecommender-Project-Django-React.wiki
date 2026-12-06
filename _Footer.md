@@ -1,0 +1,1 @@
+[Dawid Olko](https://dawidolko.pl) · Licence: [Apache-2.0](https://github.com/dawidolko/SmartRecommender-Project-Django-React/blob/main/LICENSE) · Support: [GitHub Sponsors](https://github.com/sponsors/dawidolko) · [Buy Coffee](https://buycoffee.to/dawidolko)
